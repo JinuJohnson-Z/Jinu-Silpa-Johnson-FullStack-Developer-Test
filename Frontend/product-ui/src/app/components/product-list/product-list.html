@@ -1,0 +1,100 @@
+<section>
+  <div class="page-header">
+    <div>
+      <h2>Products</h2>
+
+      <p>
+        View and manage available products.
+      </p>
+    </div>
+
+    <a
+      class="primary-link"
+      routerLink="/products/add"
+    >
+      Add Product
+    </a>
+  </div>
+
+  @if (loading()) {
+    <p>Loading products...</p>
+  }
+
+  @if (errorMessage()) {
+    <div class="error">
+      {{ errorMessage() }}
+    </div>
+  }
+
+  @if (
+    !loading() &&
+    !errorMessage() &&
+    products().length === 0
+  ) {
+    <p>No products are currently available.</p>
+  }
+
+  @if (products().length > 0) {
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (
+            product of products();
+            track product.id
+          ) {
+            <tr>
+              <td>{{ product.id }}</td>
+
+              <td>{{ product.name }}</td>
+
+              <td>
+                {{ product.price | currency }}
+              </td>
+
+              <td>{{ product.quantity }}</td>
+
+              <td class="actions">
+                <a
+                  [routerLink]="[
+                    '/products',
+                    product.id
+                  ]"
+                >
+                  View
+                </a>
+
+                <a
+                  [routerLink]="[
+                    '/products',
+                    product.id,
+                    'edit'
+                  ]"
+                >
+                  Edit
+                </a>
+
+                <button
+                  type="button"
+                  class="delete-button"
+                  (click)="deleteProduct(product)"
+                >
+                  Delete
+                </button>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</section>

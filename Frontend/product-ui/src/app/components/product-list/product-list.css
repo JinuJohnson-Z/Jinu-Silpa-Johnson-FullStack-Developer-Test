@@ -1,0 +1,72 @@
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.page-header h2 {
+  margin-bottom: 0.25rem;
+}
+
+.page-header p {
+  margin: 0;
+  color: #566273;
+}
+
+.primary-link {
+  padding: 0.7rem 1rem;
+  color: white;
+  text-decoration: none;
+  background: #1456a0;
+  border-radius: 4px;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  padding: 0.85rem;
+  text-align: left;
+  border-bottom: 1px solid #d9dfe8;
+}
+
+th {
+  color: white;
+  background: #173b65;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.actions a {
+  color: #1456a0;
+}
+
+.delete-button {
+  padding: 0.4rem 0.75rem;
+  color: white;
+  background: #b42318;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.error {
+  padding: 0.8rem;
+  color: #b42318;
+  background: #fee4e2;
+  border-radius: 4px;
+}

@@ -1,0 +1,41 @@
+.detail-card {
+  max-width: 600px;
+  padding: 2rem;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid #d9dfe8;
+  border-radius: 8px;
+}
+
+dl div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #e5e9ef;
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd {
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.edit-link {
+  padding: 0.6rem 1rem;
+  color: white;
+  text-decoration: none;
+  background: #1456a0;
+  border-radius: 4px;
+}
+
+.error {
+  color: #b42318;
+}

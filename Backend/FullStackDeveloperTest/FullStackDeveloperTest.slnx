@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/BinarySearchTree/">
+    <Project Path="BinarySearchTree/BinarySearchTree/BinarySearchTree.csproj" />
+  </Folder>
+  <Folder Name="/OOP_Test/">
+    <Project Path="OOP_Test/OOP_Test/OOP_Test.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi.Tests/">
+    <File Path="ProductsApiTests.cs" />
+    <Project Path="ProductApi.Tests/ProductApi.Tests/ProductApi.Tests.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/">
+    <Project Path="ProductApi/ProductApi/ProductApi.csproj" />
+  </Folder>
+</Solution>

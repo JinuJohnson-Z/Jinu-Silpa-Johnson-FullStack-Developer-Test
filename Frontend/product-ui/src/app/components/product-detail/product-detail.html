@@ -1,0 +1,56 @@
+<section class="detail-card">
+  @if (loading()) {
+    <p>Loading product...</p>
+  } @else if (errorMessage()) {
+    <p class="error">
+      {{ errorMessage() }}
+    </p>
+
+    <a routerLink="/products">
+      Back to products
+    </a>
+  } @else if (product(); as currentProduct) {
+    <h2>Product Details</h2>
+
+    <dl>
+      <div>
+        <dt>ID</dt>
+        <dd>{{ currentProduct.id }}</dd>
+      </div>
+
+      <div>
+        <dt>Name</dt>
+        <dd>{{ currentProduct.name }}</dd>
+      </div>
+
+      <div>
+        <dt>Price</dt>
+        <dd>
+          {{ currentProduct.price | currency }}
+        </dd>
+      </div>
+
+      <div>
+        <dt>Quantity</dt>
+        <dd>{{ currentProduct.quantity }}</dd>
+      </div>
+    </dl>
+
+    <div class="actions">
+      <a
+        class="edit-link"
+        [routerLink]="[
+          '/products',
+          currentProduct.id,
+          'edit'
+        ]"
+      >
+        Edit Product
+      </a>
+
+      <a routerLink="/products">
+        Back to Products
+      </a>
+    </div>
+  }
+</section>

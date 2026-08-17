@@ -1,0 +1,55 @@
+.form-card {
+  max-width: 600px;
+  padding: 2rem;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid #d9dfe8;
+  border-radius: 8px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+}
+
+label {
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+
+input {
+  padding: 0.7rem;
+  border: 1px solid #aeb7c4;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+button {
+  padding: 0.7rem 1rem;
+  color: white;
+  background: #1456a0;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.buttons a {
+  color: #1456a0;
+}
+
+.error,
+.error-text {
+  color: #b42318;
+}

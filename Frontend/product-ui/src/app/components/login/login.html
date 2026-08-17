@@ -1,0 +1,56 @@
+<section class="login-container">
+  <div class="login-card">
+    <h2>Sign in</h2>
+
+    <p>
+      Enter any username and password to access
+      product management.
+    </p>
+
+    <form
+      (ngSubmit)="login()"
+      #loginForm="ngForm"
+    >
+      <div class="form-group">
+        <label for="username">
+          Username
+        </label>
+
+        <input
+          id="username"
+          name="username"
+          type="text"
+          [(ngModel)]="username"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">
+          Password
+        </label>
+
+        <input
+          id="password"
+          name="password"
+          type="password"
+          [(ngModel)]="password"
+          required
+        />
+      </div>
+
+      @if (errorMessage) {
+        <p class="error">
+          {{ errorMessage }}
+        </p>
+      }
+
+      <button
+        type="submit"
+        [disabled]="loginForm.invalid"
+      >
+        Login
+      </button>
+    </form>
+  </div>
+</section>
